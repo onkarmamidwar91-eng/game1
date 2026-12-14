@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecbb480906fe1364680b429fe8e19aa4, type: 3}
+  m_Name: Vijaya
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.WeaponData
+  weaponName: Vijaya
+  weaponType: 0
+  weaponPrefab: {fileID: 8460242472008300925, guid: a20683e257526bf4398d8e3e71417c50, type: 3}
+  projectilePrefab: {fileID: 3858652866679722213, guid: c9cf984e95e7e8547ba606e99477a4bc, type: 3}
+  lightDamage: 18
+  heavyDamage: 48
+  attackSpeed: 1.3
+  range: 35
+  staminaCost: 15
+  hitStun: 0.25
+  knockbackForce: 4
+  specialCooldown: 10
+  specialStaminaCost: 25
+  hitVfxPrefab: {fileID: 0}
+  hitSfx: {fileID: 8300000, guid: 4975adc552fb0844988a804aef6a9089, type: 3}
+  animationSet: {fileID: 0}
+  socket: 1

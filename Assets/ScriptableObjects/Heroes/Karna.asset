@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f537adad317d84dba843acb184a818, type: 3}
+  m_Name: Karna
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Core.HeroData
+  heroId: Karna
+  heroName: Karna
+  role: Archer & Duelist
+  portrait: {fileID: 21300000, guid: 02e2051eafb1b9a47996c80381a099f8, type: 3}
+  characterPrefab: {fileID: 3060250017107153058, guid: c5c141ea34e7f3849932ac2f1bcb9c14, type: 3}
+  moveSpeed: 6.2
+  sprintSpeed: 9.2
+  maxHealth: 110
+  signatureWeaponName: Vijaya
+  signatureAstraName: Brahmastra

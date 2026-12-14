@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90d28907fe1d3a042a1205b2ed46fbcc, type: 3}
+  m_Name: Chapter_07
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Story.ChapterData
+  chapterNumber: 7
+  chapterTitle: The Gita Interlude
+  sceneName: GitaChariot
+  defaultHeroId: Arjuna
+  objectiveSummary: Speak with Krishna between the frozen armies before Day 1 begins.
+  sanjayaIntroLine: 
+  isStoryOnly: 1
+  openingDialogue: {fileID: 11400000, guid: 87f9293805f09cd4aaba0acb7acf8bb7, type: 2}

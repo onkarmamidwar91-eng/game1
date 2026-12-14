@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90d28907fe1d3a042a1205b2ed46fbcc, type: 3}
+  m_Name: Chapter_06
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Story.ChapterData
+  chapterNumber: 6
+  chapterTitle: The Mission of Peace
+  sceneName: HastinapuraCourt
+  defaultHeroId: Arjuna
+  objectiveSummary: Witness Krishna's peace embassy and Kunti's meeting with Karna.
+  sanjayaIntroLine: 
+  isStoryOnly: 1
+  openingDialogue: {fileID: 11400000, guid: cd08b32c919683e4fad536faefd9d3e4, type: 2}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b8376bf9c0dc943a2a027369b79563, type: 3}
+  m_Name: Pashupatastra
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.AstraData
+  astraName: Pashupatastra
+  description: Arjuna's righteous purge dealing 500 damage to all visible enemies.
+  dharmaCost: 80
+  cooldown: 30
+  chargeTime: 3
+  minimumDharmaRequired: 70
+  usesPerBattle: 1
+  vfxPrefab: {fileID: 7123646033655799796, guid: aa7d14f6810eba1419431fc6b6b6441e, type: 3}
+  castSfx: {fileID: 8300000, guid: 7a752ca9e8306334badcd84e413d7aef, type: 3}
+  allowedHeroIds:
+  - Arjuna
+  effectTypeName: 
+  scorchDecalPrefab: {fileID: 0}

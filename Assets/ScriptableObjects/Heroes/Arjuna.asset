@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f537adad317d84dba843acb184a818, type: 3}
+  m_Name: Arjuna
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Core.HeroData
+  heroId: Arjuna
+  heroName: Arjuna
+  role: Archer
+  portrait: {fileID: 21300000, guid: e930fb264ee6ba14493f89c9435faa07, type: 3}
+  characterPrefab: {fileID: 4455428895712179750, guid: e393c50d253d4e24095393d6efe7ffc7, type: 3}
+  moveSpeed: 6.5
+  sprintSpeed: 9.5
+  maxHealth: 100
+  signatureWeaponName: Gandiva
+  signatureAstraName: Pashupatastra

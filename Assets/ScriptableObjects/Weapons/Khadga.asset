@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecbb480906fe1364680b429fe8e19aa4, type: 3}
+  m_Name: Khadga
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.WeaponData
+  weaponName: Khadga
+  weaponType: 2
+  weaponPrefab: {fileID: 8338723626872761767, guid: 23d3ddcd5cb462240b94e76cc72840e3, type: 3}
+  projectilePrefab: {fileID: 0}
+  lightDamage: 14
+  heavyDamage: 35
+  attackSpeed: 1.6
+  range: 2
+  staminaCost: 10
+  hitStun: 0.25
+  knockbackForce: 4
+  specialCooldown: 7
+  specialStaminaCost: 15
+  hitVfxPrefab: {fileID: 0}
+  hitSfx: {fileID: 8300000, guid: c3ec7be157480f34687cec17e24e77eb, type: 3}
+  animationSet: {fileID: 0}
+  socket: 0

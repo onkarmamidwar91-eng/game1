@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ab7d2d7eacab5a419984ebb67ceb13b, type: 3}
+  m_Name: Day_05
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Story.DayData
+  dayNumber: 5
+  commanderName: Bhishma
+  dayTitle: 'Day 5: Bhishma''s Command'
+  formationName: Krauncha
+  isNightBattle: 0
+  waveCount: 4
+  enemiesPerWave: 10
+  dharmaTarget: 55
+  bossName: Bhishma
+  unlockHeroId: Nakula
+  enemyPrefabs:
+  - {fileID: 7625568690727450287, guid: 4361fda3c0566c54ca801eb2ae95020a, type: 3}
+  - {fileID: 1478069115558760108, guid: 50832b8b9506b304b8e2893fba213cd2, type: 3}
+  - {fileID: 8017150054448708407, guid: 49a8ba749a2034e44b6bcd75be63cdba, type: 3}
+  bossPrefab: {fileID: 5185742941247367510, guid: 24a1292b59b6ce3438e904235d29a1dd, type: 3}

@@ -1,0 +1,325 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3996162446212633971
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4341162447675248585}
+  - component: {fileID: 7456998768227736211}
+  - component: {fileID: 1493297989823506448}
+  - component: {fileID: 2334433393779420560}
+  - component: {fileID: 7563458734633126743}
+  - component: {fileID: 8861736268217056712}
+  - component: {fileID: 3763588682175163469}
+  - component: {fileID: 8273712966494206516}
+  - component: {fileID: 479871016139048441}
+  m_Layer: 0
+  m_Name: Hero_Nakula
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4341162447675248585
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4302152894856013859}
+  - {fileID: 4255368232735135050}
+  - {fileID: 8521492363227374626}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!143 &7456998768227736211
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.9
+  m_Radius: 0.38
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0.95, z: 0}
+--- !u!114 &1493297989823506448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5aba3643fe5bc6747a9c4ace405ae096, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Player.HeroHealth
+  maxHealth: 100
+--- !u!114 &2334433393779420560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cb661514ab9d1a42aa69b247d84b6ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.HitFeedback
+  defaultHitStopDuration: 0.05
+  defaultShakeIntensity: 0.25
+--- !u!114 &7563458734633126743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33c2df0a50008104c997ccac672673e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.CharacterAnimator
+  blendSpeed: 16
+  strideFrequency: 7.2
+  walkLegAngle: 32
+  runLegAngle: 50
+  armSwingAngle: 28
+--- !u!114 &8861736268217056712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47dbf47bc103f11459b0cfc41d51942b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.WeaponController
+  startingWeapon: {fileID: 11400000, guid: 897581aa5bf711248a206f3c08eb7498, type: 2}
+  rightHandSocket: {fileID: 4694523292102843053}
+  leftHandSocket: {fileID: 3493766533240615196}
+  backSocket: {fileID: 4255368232735135050}
+  fireOrigin: {fileID: 8521492363227374626}
+  hitFeedback: {fileID: 0}
+  maxStamina: 100
+  staminaRegenPerSec: 18
+--- !u!114 &3763588682175163469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a9a6fea70df72d468e45a2050ebc148, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.AstraController
+  equippedAstra: {fileID: 11400000, guid: 0709dbdbef5a5264eaa900294fa4f355, type: 2}
+  castOrigin: {fileID: 8521492363227374626}
+  weaponController: {fileID: 8861736268217056712}
+  hitFeedback: {fileID: 0}
+  heroId: Nakula
+--- !u!114 &8273712966494206516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaeabc45918cd33419517bddc7be5af8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Player.ThirdPersonPlayerController
+  moveSpeed: 6
+  sprintSpeed: 9
+  jumpHeight: 1.6
+  gravity: -22
+  turnSmoothSpeed: 12
+  dodgeImpulse: 9
+  dodgeDuration: 0.28
+  dodgeCooldown: 0.85
+  cameraTransform: {fileID: 0}
+--- !u!114 &479871016139048441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3996162446212633971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efd69991e3f90642b61882d3a711577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.KhadgaWeaponBehavior
+  hitDetector: {fileID: 0}
+  comboDamage: 14
+  dashDamage: 35
+  dashDistance: 7
+  dashDuration: 0.25
+  dashCooldown: 7
+  counterSlashDamage: 28
+  counterSlowMoDuration: 0.25
+--- !u!1 &8528177432034944290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4255368232735135050}
+  m_Layer: 0
+  m_Name: BackSocket
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4255368232735135050
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8528177432034944290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.25, z: -0.26}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4341162447675248585}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8718210570690873591
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8521492363227374626}
+  m_Layer: 0
+  m_Name: FireOrigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8521492363227374626
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8718210570690873591}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.35, z: 0.7}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4341162447675248585}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &4302152894856013858
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4341162447675248585}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+      propertyPath: m_Name
+      value: Hero_Nakula
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+--- !u!4 &3493766533240615196 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8374430977891772098, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+  m_PrefabInstance: {fileID: 4302152894856013858}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4302152894856013859 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+  m_PrefabInstance: {fileID: 4302152894856013858}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4694523292102843053 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -391218004754828657, guid: 3038f94741d6c154baefb00af9ac4438, type: 3}
+  m_PrefabInstance: {fileID: 4302152894856013858}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f537adad317d84dba843acb184a818, type: 3}
+  m_Name: Abhimanyu
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Core.HeroData
+  heroId: Abhimanyu
+  heroName: Abhimanyu
+  role: Chariot-Wheel Fighter
+  portrait: {fileID: 21300000, guid: d57231743d80f074c933ff215fcead33, type: 3}
+  characterPrefab: {fileID: 7388407359812283140, guid: 27633bc491a1cfd439358ca531268b56, type: 3}
+  moveSpeed: 6.8
+  sprintSpeed: 9.8
+  maxHealth: 95
+  signatureWeaponName: ChariotWheel
+  signatureAstraName: Brahmastra

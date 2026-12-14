@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b8376bf9c0dc943a2a027369b79563, type: 3}
+  m_Name: Brahmastra
+  m_EditorClassIdentifier: Assembly-CSharp::Kurukshetra.Combat.AstraData
+  astraName: Brahmastra
+  description: A 40m piercing beam dealing 300 damage and scorching the earth.
+  dharmaCost: 60
+  cooldown: 20
+  chargeTime: 2
+  minimumDharmaRequired: 0
+  usesPerBattle: 1
+  vfxPrefab: {fileID: 3024606308481721930, guid: 9bef482103db4fc45aed5895680f5857, type: 3}
+  castSfx: {fileID: 8300000, guid: d7e14348ba7dc2b4caacffa16873b947, type: 3}
+  allowedHeroIds: []
+  effectTypeName: 
+  scorchDecalPrefab: {fileID: 0}
